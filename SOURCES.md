@@ -1,5 +1,15 @@
 # Evidence and attribution
 
+## The 26-column result and the partial 25-column result
+
+The [proof for 26 columns](proofs/strength-3/binary/26-columns/projection/certificates/PROOF.md) builds on the [earlier 27-column calculation](https://github.com/KoukiHama/covering-array-proofs/tree/d054264afaf846275a6a254dba765c0536a5ab7c) and the work of Yiming Tao cited below. Its extra ingredients include an eight-point cut classification, oriented incidence counts and two local extension exclusions. A second implementation of extension shares the generation of the input prefixes. The 20-row construction is due to Christopher Smolen. The [projection, original data and CC BY 4.0 attribution](proofs/strength-3/binary/26-columns/projection/data/README.md) specify the two deleted columns.
+
+The [25-column certificates](proofs/strength-3/binary/25-columns/partial-projection/certificates/PARTIAL.md) adapt the incidence counts to 24 cuts per short side. They exclude seven or more short columns only. They do not use the local extension conclusions at 26. The short-column multiplicity bound is stated in full to avoid applying the special two-short bound outside its range.
+
+## Reproduction of the 21- and 22-column results
+
+The [included 19-row array](proofs/strength-3/binary/22-columns/extension/README.md) was obtained by completing the 27th sorted record of the five-edge enumeration. A separate positive test uses the equivalent prefix identified from an extension of the [BeatArXiv 19-row example](https://beatarxiv.org/problems/covering-array-t3-k21-v2/). The marked-pair lower bound and earlier reports are credited below. No novelty is claimed for these exact values.
+
 ## The 27-column result
 
 The claim concerns the **lower bound for 27 binary columns at strength three**. The 20-row upper bound is known. Its source, CC BY 4.0 attribution and the exact projection are recorded in the [witness notes](proofs/strength-3/binary/27-columns/projection/data/README.md).

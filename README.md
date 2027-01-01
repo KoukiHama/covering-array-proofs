@@ -12,6 +12,8 @@ A binary covering array of strength three is a table of zeros and ones. Each row
 | **CAN(3, 27, 2) = 20** | A separate, shorter exclusion using projection and agreement profiles | [Proof](proofs/strength-3/binary/27-columns/projection/certificates/PROJECTION.md) · [28 cases](proofs/strength-3/binary/27-columns/projection/certificates/CASES.md) · [20 tests](proofs/strength-3/binary/27-columns/projection/data/upper27.txt) |
 | CAN(3, 21, 2) = CAN(3, 22, 2) = 19 | Reproduction of previously reported bounds using an 18-row exclusion and an explicit 19-row array | [Exclusion](proofs/strength-3/binary/21-columns/marked-extension/certificates/ROBUST.md) · [Construction](proofs/strength-3/binary/22-columns/extension/README.md) · [19 tests](proofs/strength-3/binary/22-columns/extension/data/upper22.txt) |
 
+**Structure at 20 columns.** In every complete 18-row array on 20 binary factors, some two-column setting occurs in exactly three rows. The [structural proof](proofs/strength-3/binary/20-columns/three-point-cell/certificates/STRUCTURE.md) and [example](proofs/strength-3/binary/20-columns/three-point-cell/data/upper20.txt) are included. The minimum of 18 rows was previously known.
+
 **Partial result at 25 columns.** Any 19-row array would have at most six columns with a smaller side of size eight. The [argument](proofs/strength-3/binary/25-columns/partial-projection/certificates/PARTIAL.md) rules out [19 cases](proofs/strength-3/binary/25-columns/partial-projection/certificates/CASES.md) and leaves seven cases undecided. This does not determine CAN(3, 25, 2).
 
 ## Mixed factors

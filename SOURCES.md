@@ -27,6 +27,10 @@ Numerical optimization proposed multipliers during discovery. The verifier only 
 
 The 14–17 row bounds are cited inputs. The repository does not repeat their classifications. The combinatorial arguments also invoke Sperner's theorem, the Kruskal–Katona shadow theorem, Mantel's theorem and elementary linear algebra.
 
+## The 20-column structural result
+
+The [three-point-cell argument](proofs/strength-3/binary/20-columns/three-point-cell/certificates/STRUCTURE.md) adapts the marked-pair counts to 20 columns and adds the parity and Gram arguments for the extreme cases. The 18-row example comes from the included positive control. Its optimal row count uses the published result on 17 rows cited above. No priority is claimed for the number of rows or for a classification of arrays.
+
 ## Mixed-level results
 
 The [literal witnesses and translations](proofs/mixed/ternary-binary/README.md) are computational constructions from this project. The finite checks use their entries directly. They are separate from the cited binary array data and results. The lower bound uses elementary counting and an included ten-row classification. The constructions use standard operations on covering arrays, including fixing levels, replacing symbols by their preimages and translating in finite groups. No novelty is asserted for these techniques or for the individual parameter values.

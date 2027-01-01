@@ -89,6 +89,14 @@ python3 verify.py --columns 22
 
 The command checks both upper bounds directly, then rules out 18 rows for 21 columns. With `--quick` it checks only the 19-row witnesses. The optional `--from-prefix` command above reconstructs the saved witness from the 26-column enumeration.
 
+## The 20-column structural lemma
+
+~~~sh
+python3 -B proofs/strength-3/binary/20-columns/three-point-cell/experiments/twenty_bound.py
+~~~
+
+Check for 55 distance triples and the four thresholds in the [proof](proofs/strength-3/binary/20-columns/three-point-cell/certificates/STRUCTURE.md). Its literal witness has 9,120 interactions and 20 three-point cells. The lemma concerns the existence of at least one such cell in every complete 18 × 20 array. The number 20 describes this particular witness.
+
 ## Mixed covering arrays
 
 ~~~sh

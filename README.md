@@ -52,3 +52,16 @@ Add `--output run` to retain the reports in a new directory. Add `--quick` to sk
 5. The known construction by Christopher Smolen supplies the matching upper bound. [Data and attribution](proofs/strength-3/binary/26-columns/projection/data/README.md)
 
 Proofs are organized by strength, alphabet, number of columns and method. Alternative proofs of a result can coexist in separate method directories.
+
+## License
+
+The project's original code, documentation, certificates and examples are available under the [MIT License](LICENSE). Include the copyright and permission notice when redistributing copies or substantial portions.
+
+Third-party material retains its own terms. The following data from Christopher Smolen's Covering Array Tools and adaptations of those data are distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). When reusing them, credit the source, link to the license and indicate changes.
+
+| Data | Source and modifications |
+|---|---|
+| `upper26.txt` and `star19-control.txt` | [26-column data notes](proofs/strength-3/binary/26-columns/projection/data/README.md) |
+| `upper27.txt` | [27-column data notes](proofs/strength-3/binary/27-columns/projection/data/README.md) |
+
+See the [upstream data notice](proofs/strength-3/binary/27-columns/projection/data/LICENSE-DATA.txt) and [research credits](SOURCES.md).

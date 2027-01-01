@@ -89,6 +89,14 @@ python3 verify.py --columns 22
 
 The command checks both upper bounds directly, then rules out 18 rows for 21 columns. With `--quick` it checks only the 19-row witnesses. The optional `--from-prefix` command above reconstructs the saved witness from the 26-column enumeration.
 
+## Mixed covering arrays
+
+~~~sh
+python3 -B proofs/mixed/ternary-binary/verify.py
+~~~
+
+The [mixed-array instructions](proofs/mixed/ternary-binary/README.md) give the expected counts and an example of test generation. The mixed result has no dependency on any binary strength-three exclusion or any of the 14–17 row bounds.
+
 ## Review boundary
 
 The driver checks finite enumerations and integer arithmetic. A reader should also examine the reduction to the marked frames, the coverage of the profile generator, the counting identities, the symmetry arguments and the [cited smaller bounds](SOURCES.md). The hash list detects changes relative to this copy. It does not authenticate authorship or establish mathematical correctness.

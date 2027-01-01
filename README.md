@@ -14,7 +14,11 @@ A binary covering array of strength three is a table of zeros and ones. Each row
 
 **Partial result at 25 columns.** Any 19-row array would have at most six columns with a smaller side of size eight. The [argument](proofs/strength-3/binary/25-columns/partial-projection/certificates/PARTIAL.md) rules out [19 cases](proofs/strength-3/binary/25-columns/partial-projection/certificates/CASES.md) and leaves seven cases undecided. This does not determine CAN(3, 25, 2).
 
-## Check a result
+## Mixed factors
+
+The [mixed-array proof](proofs/mixed/ternary-binary/certificates/FAMILY.md) gives exact test counts for families at arbitrary strength with four ternary factors. [Examples and generation](proofs/mixed/ternary-binary/README.md) include optimal 250-test and 1,250-test arrays. Check these results with `python3 -B proofs/mixed/ternary-binary/verify.py`.
+
+## Check a binary result
 
 On Linux with Python 3.10+ and a C++20 compiler such as GCC 14, run from the repository root.
 

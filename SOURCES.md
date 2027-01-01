@@ -27,6 +27,10 @@ Numerical optimization proposed multipliers during discovery. The verifier only 
 
 The 14–17 row bounds are cited inputs. The repository does not repeat their classifications. The combinatorial arguments also invoke Sperner's theorem, the Kruskal–Katona shadow theorem, Mantel's theorem and elementary linear algebra.
 
+## Mixed-level results
+
+The [literal witnesses and translations](proofs/mixed/ternary-binary/README.md) are computational constructions from this project. The finite checks use their entries directly. They are separate from the cited binary array data and results. The lower bound uses elementary counting and an included ten-row classification. The constructions use standard operations on covering arrays, including fixing levels, replacing symbols by their preimages and translating in finite groups. No novelty is asserted for these techniques or for the individual parameter values.
+
 ## Scope of the claim
 
 At [Covering Array Tools commit efa8d0aa2](https://github.com/chrispbsmolen/ca-tools/tree/efa8d0aa26462eeb19b9e3c9960a288f158b995b), the lower-bound table assigns 18 to $k=17,\ldots,27$ and 20 starting at $k=28$ for binary strength three. The table is a dated comparison point. Earlier results can exist outside any one table. No priority, external acceptance, peer review or proof-assistant verification is claimed.
